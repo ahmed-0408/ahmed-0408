@@ -30,6 +30,7 @@ Software engineering student focused on applying AI to real engineering problems
 | Project | Description | Stack |
 |---|---|---|
 | [**ML Service Monitoring**](https://github.com/ahmed-0408/ml-service-monitoring) | Machine learning model served through a REST API, with dashboards and alerts that detect model drift in production. | Python, scikit-learn, FastAPI, Docker |
+| [**Car Multimodal RAG**](https://github.com/ahmed-0408/car-multimodal-rag) | Fully local multimodal RAG: search car images in plain language, then let a vision model answer questions about the retrieved images. | Python, CLIP, ChromaDB, LLaVA (Ollama), Streamlit |
 | [**EcoWaste Manager**](https://github.com/ahmed-0408/eco-waste) | Digital twin of a city's waste collection system that plans truck routes from live bin fill levels. | Java, Spring Boot, React, TypeScript |
 | [**Unity 3D Car Simulation**](https://github.com/GHF-git/unity_project) | Team project: interactive simulation to learn how a car works, assemble it and drive it. I built the engine, steering, differential and virtual instructor modules. | Unity, C# |
 
