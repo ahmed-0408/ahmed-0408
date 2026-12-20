@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Ahmed Gargouri 👋
+# Ahmed Gargouri
 
-**Software Engineering student at ISIMS (Sfax, Tunisia) · AI Engineering**
+**Software Engineering Student, ISIMS (Sfax, Tunisia) | AI Engineering**
 
-LLM agents · ML in production · digital twins
+LLM Agents · Machine Learning in Production · Digital Twins
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-gargouri-08524a310)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.gargouri0408@gmail.com)
@@ -21,22 +21,31 @@ LLM agents · ML in production · digital twins
 
 ---
 
-### 🚀 Projects
+## About
 
-| Project | What it does |
+Software engineering student focused on applying AI to real engineering problems. I build complete systems, from data and models to the services that run them, and I make sure they are tested and measured.
+
+## Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [**ML Service Monitoring**](https://github.com/ahmed-0408/ml-service-monitoring) | Machine learning model served through a REST API, with dashboards and alerts that detect model drift in production. | Python, scikit-learn, FastAPI, Docker |
+| [**EcoWaste Manager**](https://github.com/ahmed-0408/eco-waste) | Digital twin of a city's waste collection system that plans truck routes from live bin fill levels. | Java, Spring Boot, React, TypeScript |
+| [**Unity 3D Car Simulation**](https://github.com/GHF-git/unity_project) | Team project: interactive simulation to learn how a car works, assemble it and drive it. I built the engine, steering, differential and virtual instructor modules. | Unity, C# |
+
+## Contributions
+
+**[Olive Connect](https://github.com/RayenTN2/olive-connect)**, olive harvest management platform
+Built the worker and equipment management APIs, fixed a data-integrity bug in MongoDB, and contributed to the frontend and deployment.
+
+## Certifications
+
+| Issuer | Certification |
 |---|---|
-| 📈 [**ML Service Monitoring**](https://github.com/ahmed-0408/ml-service-monitoring) | ML model served with FastAPI, with dashboards and alerts when the model drifts |
-| ♻️ [**EcoWaste Manager**](https://github.com/ahmed-0408/eco-waste) | Digital twin of a city's waste collection that plans truck routes from live bin fill levels |
-| 🚗 [**Unity 3D Car Simulation**](https://github.com/GHF-git/unity_project) | Team project: learn how a car works, assemble it and drive it. I built the engine, steering, differential and virtual instructor |
-
-### 🤝 Projects I contributed to
-
-**[Olive Connect](https://github.com/RayenTN2/olive-connect)**: olive harvest management platform.
-I built the worker and equipment APIs, fixed a duplicate-data bug in MongoDB, and worked on the frontend and deployment.
-
-### 🏅 Certifications
-
-- **NVIDIA:** Deep Learning Fundamentals · Building LLM Apps with Prompt Engineering
-- **Anthropic:** Claude Code in Action · Introduction to MCP
-- **iTech University:** Agentic AI and RAG Systems
-- 🟡 Preparing **NVIDIA NCA-AMAD** (AI Model & Application Development)
+| NVIDIA | Deep Learning Fundamentals |
+| NVIDIA | Building LLM Apps with Prompt Engineering |
+| Anthropic | Claude Code in Action |
+| Anthropic | Introduction to Model Context Protocol |
+| Anthropic | Model Context Protocol: Advanced Topics |
+| iTech University | Agentic AI and RAG Systems |
+| NVIDIA | NCA-AMAD: AI Model & Application Development (in preparation) |
