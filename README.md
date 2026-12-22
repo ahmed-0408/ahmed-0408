@@ -49,4 +49,4 @@ Built the worker and equipment management APIs, fixed a data-integrity bug in Mo
 | Anthropic | Introduction to Model Context Protocol |
 | Anthropic | Model Context Protocol: Advanced Topics |
 | iTech University | Agentic AI and RAG Systems |
-| NVIDIA | NCA-AMAD: AI Model & Application Development (in preparation) |
+| NVIDIA | NCA-AMAD: AI Model & Application Development |
